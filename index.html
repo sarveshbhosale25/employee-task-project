@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employee Task & Project Management</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-page">
+<div class="login-card">
+  <div class="brand-mark">PT</div>
+  <div class="eyebrow">ACADEMIC DEMONSTRATION</div><h1>ProjectTrack</h1>
+  <p class="muted">Web-Based Project & Task Tracking System</p>
+  <form id="loginForm">
+    <label>Username</label>
+    <input id="username" type="text" placeholder="admin" required>
+    <label>Password</label>
+    <input id="password" type="password" placeholder="1234" required>
+    <button class="btn primary full" type="submit">Login</button>
+  </form><button class="btn secondary full" onclick="document.getElementById('username').value='admin';document.getElementById('password').value='1234';document.getElementById('loginForm').requestSubmit()">Enter demo workspace →</button>
+  <div class="demo-login">Demo login: <b>admin</b> / <b>1234</b></div>
+</div>
+<script src="js/app.js"></script>
+<script src="js/enhancements.js"></script></body>
+</html>

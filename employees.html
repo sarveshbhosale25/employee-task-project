@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Employees</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div class="app-shell"><aside class="sidebar"><div class="sidebar-brand"><span>PT</span><div>ProjectTrack<small>Internship Project</small></div></div><nav><a class="nav-link" href="dashboard.html">Dashboard</a><a class="nav-link" href="projects.html">Projects</a><a class="nav-link active" href="employees.html">Employees</a><a class="nav-link" href="tasks.html">Tasks</a><a class="nav-link" href="reports.html">Reports & Backup</a><a class="nav-link" href="board.html">Task Board</a></nav><button class="logout" onclick="logout()">Logout</button></aside>
+<main class="main"><header class="topbar"><div><h2>Employees</h2><p class="muted">Manage project team members</p></div><div class="top-actions"><button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">☾ Dark mode</button><button class="btn primary" onclick="openEmployeeModal()">+ Add Employee</button></div></header>
+<section class="panel"><div class="toolbar"><input id="employeeSearch" placeholder="Search employees..." oninput="renderEmployees()"></div><div class="table-wrap"><table><thead><tr><th>Name</th><th>Email</th><th>Department</th><th>Role</th><th>Task Progress</th><th>Action</th></tr></thead><tbody id="employeeTable"></tbody></table></div></section>
+</main></div>
+<div class="modal" id="employeeModal"><div class="modal-card"><button class="close" onclick="closeModal('employeeModal')">×</button><h3>Add Employee</h3><form id="employeeForm"><input type="hidden" id="eId"><label>Name</label><input id="eName" required><label>Email</label><input id="eEmail" type="email" required><label>Department</label><select id="eDept"><option>Engineering</option><option>Project Management</option><option>Procurement</option><option>Quality</option><option>Operations</option><option>IT</option></select><label>Role</label><select id="eRole"><option>Employee</option><option>Project Manager</option><option>Team Lead</option></select><button class="btn primary full">Save Employee</button></form></div></div>
+<script src="js/app.js"></script><script>requireLogin(); renderEmployees();</script>
+<script src="js/enhancements.js"></script></body></html>

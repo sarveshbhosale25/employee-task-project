@@ -1,0 +1,40 @@
+PROJECTTRACK — REVIEW 4 CHANGELOG
+================================
+
+This is an enhanced version of the Review 3 educational prototype. It remains a standalone front-end demonstration and is not Petrofac internal software.
+
+ADDITIONS IN REVIEW 4
+1. Project records can now be edited as well as added and deleted.
+2. Employee records can now be edited as well as added and deleted.
+3. Duplicate employee email addresses are rejected.
+4. Project end date is checked so it cannot be earlier than its start date.
+5. New Reports & Backup page.
+6. Native .xlsx workbook export containing three worksheets: Projects, Employees and Tasks.
+7. Improved task CSV export with UTF-8 BOM, explicit comma separator hint, quoted fields and safer spreadsheet cell handling.
+8. JSON backup download and restore for projects, employees, tasks and activity log.
+9. Navigation updated to include Reports & Backup.
+
+EXCEL EXPORT FIX
+The old version only provided a CSV download for tasks. Some Excel regional settings may open comma-separated CSV data in one column. Review 4 adds a real Open XML .xlsx workbook with separate Projects, Employees and Tasks worksheets. It downloads as ProjectTrack_Review4_Excel_Report.xlsx and opens directly in Microsoft Excel. The CSV export remains available for tasks.
+
+HOW TO OPEN
+1. Extract the ZIP file.
+2. Open the employee-task-project folder in VS Code.
+3. Open index.html with Live Server (recommended) or a browser.
+4. Sign in using admin / 1234.
+5. Use Reports & Backup > Download Excel Workbook.
+
+BACKUP / RESTORE
+Use Reports & Backup > Download Backup before clearing browser data or moving to another device. Import Backup replaces the current local project, employee and task data.
+
+TESTS PERFORMED
+- JavaScript syntax checked with Node.js.
+- Excel Open XML workbook generated, ZIP package validated, and worksheet XML parsed.
+- Confirmed workbook contains Projects, Employees and Tasks worksheets with seeded data rows.
+- HTML files checked for valid basic document structure and local links.
+
+LIMITATIONS
+- Data is stored in browser LocalStorage and is not synchronised across devices or users.
+- Login is a demo-only gate, not secure authentication.
+- Excel export is a standards-based .xlsx Open XML workbook generated in the browser.
+- Use dummy data only; do not store confidential company information.
